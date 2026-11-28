@@ -1,5 +1,4 @@
 # Modules Plan — Mediterranean Italian House
-**Course:** PJATK KC3-3  |  **Team:** Davyd Kulikov (s36299), Lukasz Pochwatko
 **Grid tool:** Blender snapping (scale = 0.25 m cells in viewport) / UE5 snapping list
 
 ## 1. Modular grid
