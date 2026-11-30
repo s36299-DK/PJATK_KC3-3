@@ -42,9 +42,9 @@ MATERIAŁY
 LISTA MODUŁÓW
 -------------
 
-== Część 1 – Ściany ==
+== Część 1 – Ściany (Davyd Kulikov, s36299) ==
 
-01 SM_Wall_2m (1 pkt)
+01 SM_Wall_2m
 
   Co to jest: Podstawowa ściana otynkowana, segment 2 m. Główny moduł elewacji, bazowy dla wszystkich wariantów ścian.
   Wymiary: 2.0 × 0.3 × 3.0 m
@@ -52,7 +52,7 @@ LISTA MODUŁÓW
   Do wymodelowania: nierówna, lekko falująca powierzchnia tynku (bevel krawędzi, nie idealnie prosto); odpryski tynku odsłaniające kamień/cegłę – geometria lub decal; szwy modułu ukryte pod listwami (cokół, gzyms)
   Referencje: Materials/rough-plaster.jpg (faktura tynku); Exteriors/stucco-villa-exterior.jpg (otynkowana elewacja willi); Walls/Burano-weathered-wall.jpg (zniszczony tynk, odpryski)
 
-02 SM_Wall_1m (1 pkt)
+02 SM_Wall_1m
 
   Co to jest: Wąska ściana 1 m – wypełnienie przy narożnikach i między otworami, pozwala uzyskać nieparzyste długości elewacji.
   Wymiary: 1.0 × 0.3 × 3.0 m
@@ -60,7 +60,7 @@ LISTA MODUŁÓW
   Do wymodelowania: identyczna faktura i krawędzie jak SM_Wall_2m (kafelkowanie UV 1:1)
   Referencje: Exteriors/Tuscan-villa-urns.jpg (wąski pas ściany obok drzwi); Windows/Metropolitan-City-of-Rome-Shutters.jpg (pas między oknami)
 
-03 SM_Wall_Corner (2 pkt)
+03 SM_Wall_Corner
 
   Co to jest: Narożnik zewnętrzny łączący dwie ściany pod kątem 90°, z kamiennymi ciosami narożnymi (cantonali) układanymi na przemian.
   Wymiary: 0.3 × 0.3 × 3.0 m (+ narożniki ciosowe 0.5/0.3 × 0.25 m)
@@ -68,7 +68,7 @@ LISTA MODUŁÓW
   Do wymodelowania: naprzemienne bloki narożne (długi/krótki), wysokość warstwy 0.25 m; lekko nieregularne krawędzie kamieni, fazowane
   Referencje: Exteriors/06_Raggiolo_stone_house.jpg (kamienny narożnik domu); Doors/tuscany-in-Italien.jpg (narożnik budynku z kamienia); Materials/limestone-background-in-Aspra.jpg (bloki kamienia)
 
-04 SM_Wall_Window_2m (2 pkt)
+04 SM_Wall_Window_2m
 
   Co to jest: Ściana z prostokątnym otworem okiennym – gniazdo na SM_Window_Shuttered.
   Wymiary: 2.0 × 0.3 × 3.0 m, otwór 1.0 × 1.5 m (parapet 1.0 m)
@@ -76,7 +76,7 @@ LISTA MODUŁÓW
   Do wymodelowania: głębokie ościeża (0.3 m) z tynkiem zawiniętym do środka; otwór dokładnie 1.0 × 1.5 m, wycentrowany (0.5 m od krawędzi)
   Referencje: Doors/architecture-in-Florence.jpg (rytm okien na elewacji); Exteriors/Tuscan-villa-urns.jpg (okno w gładkiej ścianie); Windows/06_Shutters_stone_frame_Milan.jpg (proporcje otworu)
 
-05 SM_Wall_WindowArched_2m (2 pkt)
+05 SM_Wall_WindowArched_2m
 
   Co to jest: Ściana z otworem okiennym zamkniętym łukiem pełnym – gniazdo na SM_Window_Arched. Typowe dla pięter willi.
   Wymiary: 2.0 × 0.3 × 3.0 m, otwór 1.0 × 1.5 m zakończony łukiem R 0.5
@@ -84,7 +84,7 @@ LISTA MODUŁÓW
   Do wymodelowania: łuk półokrągły (min. 12 segmentów), ościeże w grubości ściany
   Referencje: Windows/04_Arched_shutters_Lucca.jpg (łukowe okna w tynku); Exteriors/IMG_0993.webp (okna łukowe na elewacji); Exteriors/IMG_0988.jpeg (okno z łukiem)
 
-06 SM_Wall_Door_2m (2 pkt)
+06 SM_Wall_Door_2m
 
   Co to jest: Ściana z otworem drzwiowym – gniazdo na SM_Door_Wooden (parter) i SM_Door_Balcony (piętro).
   Wymiary: 2.0 × 0.3 × 3.0 m, otwór 1.2 × 2.5 m
@@ -92,7 +92,7 @@ LISTA MODUŁÓW
   Do wymodelowania: otwór 1.2 × 2.5 m od poziomu 0, ościeża jak w oknach
   Referencje: Doors/04_Door_stone_wall_Esino.jpg (drzwi w grubym murze); Doors/01_Old_green_door_Corniglia.jpg (otwór drzwiowy w ścianie); Exteriors/Tuscan-villa-urns.jpg (drzwi w elewacji willi)
 
-07 SM_Wall_Loggia_2m (2 pkt)
+07 SM_Wall_Loggia_2m
 
   Co to jest: Przęsło arkady/loggii z łukiem i kamienną archiwoltą. Łączone z SM_Column_Tuscan daje portyk/loggię.
   Wymiary: 2.0 × 0.3 × 3.0 m, arkada 1.6 m, klucz łuku 2.8 m
@@ -102,7 +102,7 @@ LISTA MODUŁÓW
 
 == Część 2 – Okna i drzwi (Łukasz Pochwatko, s35840) ==
 
-08 SM_Window_Shuttered (3 pkt)
+08 SM_Window_Shuttered
 
   Co to jest: Okno skrzynkowe z otwartymi okiennicami żaluzjowymi (persiane), kamienną opaską i parapetem. Wstawiane w SM_Wall_Window_2m.
   Wymiary: 2.3 × 0.3 × 1.75 m (otwór 1.0 × 1.5 m)
@@ -110,7 +110,7 @@ LISTA MODUŁÓW
   Do wymodelowania: okiennice z lamelami (ramiaki + skośne lamele); rama okna dwuskrzydłowa ze szczebliną; kamienna opaska 0.15 m i wystający parapet; zawiasy i haczyki okiennic (małe detale)
   Referencje: Windows/03_Blue_louvered_shutters_Urbino.jpg (okiennice żaluzjowe); Windows/05_Shutters_flower_boxes_Urbino.jpg (okno + okiennice); Windows/02_Wooden_shutter_brick_wall_Assisi.jpg (lamele, rama); Windows/06_Shutters_stone_frame_Milan.jpg (kamienna opaska)
 
-09 SM_Window_Arched (3 pkt)
+09 SM_Window_Arched
 
   Co to jest: Okno łukowe z ceglaną opaską, półokrągłym naświetlem i okiennicami. Wstawiane w SM_Wall_WindowArched_2m.
   Wymiary: 1.7 × 0.65 × 1.7 m (otwór łukowy 1.0 × 1.5 m)
@@ -118,7 +118,7 @@ LISTA MODUŁÓW
   Do wymodelowania: ceglana opaska łuku (pojedyncze cegły w klinach); półokrągłe naświetle z podziałem; okiennice dopasowane do łuku, uchylone; kamienny parapet
   Referencje: Windows/04_Arched_shutters_Lucca.jpg (okiennice łukowe, opaska); Balconies/01_Stone_balcony_arched_window.jpg (kamienny łuk okna); Exteriors/IMG_0993.webp (łukowe okna z okiennicami)
 
-10 SM_Door_Wooden (3 pkt)
+10 SM_Door_Wooden
 
   Co to jest: Dwuskrzydłowe drewniane drzwi wejściowe z naświetlem (lunetta) z kutą kratą, w kamiennym portalu z gzymsem i progiem.
   Wymiary: 1.8 × 0.45 × 3.0 m (otwór 1.2 × 2.5 m)
@@ -126,7 +126,7 @@ LISTA MODUŁÓW
   Do wymodelowania: skrzydła z płycinami / nabijane ćwiekami; lunetta z kratą promienistą; kamienny portal z gzymsem nad drzwiami; kołatka, okucia, zawiasy; kamienny próg/stopień
   Referencje: Doors/03_Arched_door_stone_portal_Arezzo.jpg (portal + lunetta); Doors/05_Arched_wooden_door_Scanno.jpg (płyciny, kołatka); Doors/02_Old_wooden_door_Rome.jpg (ćwieki, okucia); Doors/architecture-in-Florence.jpg (drzwi z naświetlem)
 
-11 SM_Door_Balcony (2 pkt)
+11 SM_Door_Balcony
 
   Co to jest: Portafinestra – przeszklone drzwi balkonowe z okiennicami żaluzjowymi, na piętra nad balkonami.
   Wymiary: 2.6 × 0.25 × 2.6 m (otwór 1.2 × 2.5 m)
@@ -134,7 +134,7 @@ LISTA MODUŁÓW
   Do wymodelowania: dwa skrzydła z cokołem i szprosami; okiennice wysokie (te same lamele co w SM_Window_Shuttered); kamienna opaska
   Referencje: Balconies/03_Blue_door_iron_balcony_Otranto.jpg (drzwi balkonowe); Exteriors/IMG_0989.jpeg (portafinestra na piętrze); Exteriors/Tuscan-villa-urns.jpg (okiennice drzwiowe)
 
-12 SM_Trim_Plinth_2m (1 pkt)
+12 SM_Trim_Plinth_2m
 
   Co to jest: Kamienny cokół (zoccolatura) – listwa przykrywająca dół ściany, łączy ścianę z terenem.
   Wymiary: 2.0 × 0.12 × 0.6 m
@@ -142,9 +142,9 @@ LISTA MODUŁÓW
   Do wymodelowania: bloki kamienia z fugami; fazowany kamienny daszek cokołu
   Referencje: Doors/03_Arched_door_stone_portal_Arezzo.jpg (kamienny pas u dołu); Exteriors/Tuscan-villa-urns.jpg (cokół willi); Walls/01_Stone_wall_arched_door_Vertine.jpg (kamień łamany)
 
-== Część 3 – Balkony, schody, kolumny (Kacper Bogusz, s36428)==
+== Część 3 – Balkony, schody, kolumny (Kacper Bogusz, s36428) ==
 
-13 SM_Balcony_Slab_2m (2 pkt)
+13 SM_Balcony_Slab_2m
 
   Co to jest: Kamienna płyta balkonu z profilowaną krawędzią i wspornikami (mensole). Pivot na licu ściany, góra płyty = poziom piętra (3 m).
   Wymiary: 2.06 × 1.03 × 0.6 m (płyta 0.15 m + wsporniki)
@@ -152,7 +152,7 @@ LISTA MODUŁÓW
   Do wymodelowania: profil krawędzi płyty; 2 wsporniki w kształcie konsoli z wolutą; posadzka z płytek cotto
   Referencje: Balconies/02_Ligurian_facade_balustrade_balconies.jpg (płyty balkonów); Balconies/01_Stone_balcony_arched_window.jpg (kamienna płyta + wsporniki); Balconies/04_Amalfi_balconies.jpg (balkon na wspornikach)
 
-14 SM_Railing_Iron_2m (3 pkt)
+14 SM_Railing_Iron_2m
 
   Co to jest: Kuta balustrada żelazna z pionowymi prętami i ornamentem (spirale/koła) – balkony i schody.
   Wymiary: 2.06 × 0.06 × 1.0 m
@@ -160,7 +160,7 @@ LISTA MODUŁÓW
   Do wymodelowania: pręty co 0.12 m, pochwyt i dolna listwa; ornament: spirale / koła / kosze; słupki końcowe (moduł do łączenia w ciąg)
   Referencje: Balconies/03_Blue_door_iron_balcony_Otranto.jpg (kuta balustrada); Exteriors/IMG_0989.jpeg (balustrada z ornamentem); Windows/01_Shutters_with_flowers_Crespi_dAdda.jpg (francuski balkonik); Exteriors/IMG_0983.jpeg (balkon z kratą)
 
-15 SM_Balustrade_Stone_2m (3 pkt)
+15 SM_Balustrade_Stone_2m
 
   Co to jest: Kamienna balustrada z tralkami (balaskami), cokołem i pochwytem – tarasy, loggie, schody ogrodowe.
   Wymiary: 2.0 × 0.34 × 1.0 m (tralki co 0.25 m)
@@ -168,7 +168,7 @@ LISTA MODUŁÓW
   Do wymodelowania: toczone tralki (profil wazonowy – lathe/screw); postument końcowy; profilowany pochwyt i cokół
   Referencje: Balconies/CernobbioItalybalcony.jpg (tralki, postumenty); Balconies/02_Ligurian_facade_balustrade_balconies.jpg (balustrady balkonów); Exteriors/IMG_0988.jpeg (balustrada tarasu); Stairs/Villa-d’Este-stairs.jpg (balustrada schodów)
 
-16 SM_Stairs_Stone (2 pkt)
+16 SM_Stairs_Stone
 
   Co to jest: Kamienne schody zewnętrzne – jeden bieg = pół kondygnacji (2 biegi = 3 m). Do wejść i tarasów na zboczu.
   Wymiary: 1.0 × 3.3 × 1.5 m (10 stopni 0.15 × 0.3)
@@ -176,7 +176,7 @@ LISTA MODUŁÓW
   Do wymodelowania: stopnie z zaokrągloną krawędzią i zużyciem na środku; murowany policzek z kamienia łamanego; spocznik 0.3 m
   Referencje: Stairs/01_Positano_steps_greenery.jpg (kamienne stopnie); Stairs/Villa-d’Este-stairs.jpg (reprezentacyjne schody); Exteriors/IMG_0989.jpeg (schody wejściowe); Exteriors/IMG_0993.webp (schody ogrodowe)
 
-17 SM_Column_Tuscan (2 pkt)
+17 SM_Column_Tuscan
 
   Co to jest: Kolumna toskańska z bazą, trzonem z entazą i prostym kapitelem – podpora loggii/portyku (z SM_Wall_Loggia_2m).
   Wymiary: 0.5 × 0.5 × 3.0 m (trzon Ø 0.36 m)
@@ -184,9 +184,9 @@ LISTA MODUŁÓW
   Do wymodelowania: entaza trzonu (zwężenie ku górze); baza: plinta + wałek (torus); kapitel: echinus + abakus
   Referencje: Details/LaRotonda-columns.jpg (kolumny klasyczne); Details/Palazzo-Vecchietti-columns.jpg (kolumna + łuk); Exteriors/IMG_0989.jpeg (kolumna przy wejściu)
 
-== Część 4 – Dach i wykończenia ==
+== Część 4 – Dach i wykończenia (Miłosz Kasperuk) ==
 
-18 SM_Roof_Tiles_2x2 (2 pkt)
+18 SM_Roof_Tiles_2x2
 
   Co to jest: Połać dachu kryta dachówką coppi – moduł kafelkowany w szerz i w górę połaci.
   Wymiary: 2.0 × 2.0 (rzut) × 1.0 m (wzniesienie), spadek 1:2
@@ -194,7 +194,7 @@ LISTA MODUŁÓW
   Do wymodelowania: rzędy dachówek mnich-mniszka co 0.25 m (zakładki, nieregularność); mech/porosty – w materiale; krawędzie modułu tak, by rzędy łączyły się bez szwów
   Referencje: Roofs/02_Coppi_tiles_brick_lattice.jpg (dachówki coppi); Roofs/Sienne-terracotta-roofs.jpg (połacie z terakoty); Roofs/04_Terracotta_roof_with_cactus_Calcata.jpg (rzędy dachówek); Exteriors/09_Lucca_hillside_houses.jpg (dach domu)
 
-19 SM_Roof_Eave_2m (3 pkt)
+19 SM_Roof_Eave_2m
 
   Co to jest: Okap (gronda) z drewnianymi krokwiami (travicelli), podbitką ceglaną/deskową, deską czołową, rynną i gzymsem.
   Wymiary: 2.0 × 0.9 × 0.5 m (wysięg 0.5 m)
@@ -202,7 +202,7 @@ LISTA MODUŁÓW
   Do wymodelowania: krokwie co 0.5 m wystające spod dachu; podbitka z cegieł/desek; rynna półokrągła; gzyms podokapowy na ścianie; pierwszy rząd dachówek (okap)
   Referencje: Details/01_Eaves_plaster_and_tiles.jpg (okap + podbitka); Exteriors/06_Raggiolo_stone_house.jpg (okap z wysięgiem); Roofs/01_Citta_della_Pieve_roofs.jpg (okapy z dachówką); Exteriors/stucco-villa-exterior.jpg (gzyms willi)
 
-20 SM_Roof_Ridge_2m (1 pkt)
+20 SM_Roof_Ridge_2m
 
   Co to jest: Kalenica z gąsiorów (coppi) na zaprawie – zamyka górę dwóch połaci.
   Wymiary: 2.0 × 0.3 × 0.25 m
@@ -210,7 +210,7 @@ LISTA MODUŁÓW
   Do wymodelowania: gąsiory z zakładkami; zaprawa wyciekająca spod gąsiorów
   Referencje: Roofs/05_Feltre_roofs_chimneys.jpg (kalenice); Exteriors/09_Lucca_hillside_houses.jpg (kalenica domu); Doors/tuscany-in-Italien.jpg (kalenica domu wiejskiego)
 
-21 SM_Roof_Verge_2m (1 pkt)
+21 SM_Roof_Verge_2m
 
   Co to jest: Krawędź szczytowa dachu (wiatrownica) – rząd dachówek i listwa zamykająca połać nad ścianą szczytową.
   Wymiary: 0.3 × 2.24 (po spadku) × 0.3 m
@@ -218,7 +218,7 @@ LISTA MODUŁÓW
   Do wymodelowania: skrajny rząd dachówek wystający poza szczyt; tynkowana/kamienna listwa pod krawędzią
   Referencje: Exteriors/06_Raggiolo_stone_house.jpg (krawędź szczytu); Roofs/01_Citta_della_Pieve_roofs.jpg (krawędź połaci nad szczytem); Doors/tuscany-in-Italien.jpg (szczyt dachu)
 
-22 SM_Chimney (2 pkt)
+22 SM_Chimney
 
   Co to jest: Komin z czapą (comignolo) – trzon otynkowany, czapa z cegły na 4 słupkach z daszkiem z dachówek.
   Wymiary: 0.74 × 0.74 × 2.0 m (trzon 0.5 × 0.5)
@@ -226,7 +226,7 @@ LISTA MODUŁÓW
   Do wymodelowania: ceglane słupki i otwory czapy; mini daszek kopertowy z dachówek; obróbka trzonu przy połaci
   Referencje: Roofs/03_Chimneys_terracotta_roof.jpg (kominy z czapą); Roofs/05_Feltre_roofs_chimneys.jpg (wysoki komin); Exteriors/06_Raggiolo_stone_house.jpg (komin na dachu)
 
-23 SM_Wall_Gable_2m (1 pkt)
+23 SM_Wall_Gable_2m
 
   Co to jest: Połówka szczytu ściany (trójkąt zgodny ze spadkiem dachu 1:2). Dwie sztuki (jedna odbita) = szczyt domu 4 m.
   Wymiary: 2.0 × 0.3 × 1.0 m (trójkąt 1:2)
@@ -234,7 +234,7 @@ LISTA MODUŁÓW
   Do wymodelowania: skos zgodny z modułem dachu; faktura jak ściany
   Referencje: Exteriors/06_Raggiolo_stone_house.jpg (ściana szczytowa); Doors/tuscany-in-Italien.jpg (szczyt domu); Exteriors/IMG_0983.jpeg (szczyty willi)
 
-24 SM_Trim_StringCourse_2m (1 pkt)
+24 SM_Trim_StringCourse_2m
 
   Co to jest: Gzyms międzykondygnacyjny (marcapiano) – listwa na wys. 3 m, ukrywa szew między modułami pięter.
   Wymiary: 2.0 × 0.1 × 0.2 m
@@ -242,7 +242,7 @@ LISTA MODUŁÓW
   Do wymodelowania: profil schodkowy/kapinos; łączenie końcówek na narożniku (wersja z uciosem 45° opcjonalnie)
   Referencje: Windows/04_Arched_shutters_Lucca.jpg (gzyms pod oknami); Windows/Metropolitan-City-of-Rome-Shutters.jpg (gzyms między piętrami); Balconies/Società-Filatura-Cascami-Seta.jpg (listwa w elewacji)
 
-25 SM_Floor_Cotto_2x2 (1 pkt)
+25 SM_Floor_Cotto_2x2
 
   Co to jest: Posadzka z płytek cotto (terakota) – tarasy, patio, balkony, loggie.
   Wymiary: 2.0 × 2.0 × 0.1 m
