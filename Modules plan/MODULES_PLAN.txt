@@ -142,7 +142,7 @@ LISTA MODUŁÓW
   Do wymodelowania: bloki kamienia z fugami; fazowany kamienny daszek cokołu
   Referencje: Doors/03_Arched_door_stone_portal_Arezzo.jpg (kamienny pas u dołu); Exteriors/Tuscan-villa-urns.jpg (cokół willi); Walls/01_Stone_wall_arched_door_Vertine.jpg (kamień łamany)
 
-== Część 3 – Balkony, schody, kolumny ==
+== Część 3 – Balkony, schody, kolumny (Kacper Bogusz, s36428)==
 
 13 SM_Balcony_Slab_2m (2 pkt)
 
