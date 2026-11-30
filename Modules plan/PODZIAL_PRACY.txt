@@ -1,0 +1,51 @@
+PODZIAŁ PRACY – kit modularny: Mediterranean Italian house (dom śródziemnomorski / toskański)
+Praca podzielona po równo na 4 części, jedna część na osobę.
+
+Część 1 – Ściany (Davyd Kulikov, s36299)  (moduły: 7)
+  01  SM_Wall_2m                 2.0 × 0.3 × 3.0 m
+  02  SM_Wall_1m                 1.0 × 0.3 × 3.0 m
+  03  SM_Wall_Corner             0.3 × 0.3 × 3.0 m (+ narożniki ciosowe 0.5/0.3 × 0.25 m)
+  04  SM_Wall_Window_2m          2.0 × 0.3 × 3.0 m, otwór 1.0 × 1.5 m (parapet 1.0 m)
+  05  SM_Wall_WindowArched_2m    2.0 × 0.3 × 3.0 m, otwór 1.0 × 1.5 m zakończony łukiem R 0.5
+  06  SM_Wall_Door_2m            2.0 × 0.3 × 3.0 m, otwór 1.2 × 2.5 m
+  07  SM_Wall_Loggia_2m          2.0 × 0.3 × 3.0 m, arkada 1.6 m, klucz łuku 2.8 m
+
+Część 2 – Okna i drzwi (Łukasz Pochwatko, s35840)  (moduły: 5)
+  08  SM_Window_Shuttered        2.3 × 0.3 × 1.75 m (otwór 1.0 × 1.5 m)
+  09  SM_Window_Arched           1.7 × 0.65 × 1.7 m (otwór łukowy 1.0 × 1.5 m)
+  10  SM_Door_Wooden             1.8 × 0.45 × 3.0 m (otwór 1.2 × 2.5 m)
+  11  SM_Door_Balcony            2.6 × 0.25 × 2.6 m (otwór 1.2 × 2.5 m)
+  12  SM_Trim_Plinth_2m          2.0 × 0.12 × 0.6 m
+
+Część 3 – Balkony, schody, kolumny (Kacper Bogusz, s36428)  (moduły: 5)
+  13  SM_Balcony_Slab_2m         2.06 × 1.03 × 0.6 m (płyta 0.15 m + wsporniki)
+  14  SM_Railing_Iron_2m         2.06 × 0.06 × 1.0 m
+  15  SM_Balustrade_Stone_2m     2.0 × 0.34 × 1.0 m (tralki co 0.25 m)
+  16  SM_Stairs_Stone            1.0 × 3.3 × 1.5 m (10 stopni 0.15 × 0.3)
+  17  SM_Column_Tuscan           0.5 × 0.5 × 3.0 m (trzon Ø 0.36 m)
+
+Część 4 – Dach i wykończenia (Miłosz Kasperuk)  (moduły: 8)
+  18  SM_Roof_Tiles_2x2          2.0 × 2.0 (rzut) × 1.0 m (wzniesienie), spadek 1:2
+  19  SM_Roof_Eave_2m            2.0 × 0.9 × 0.5 m (wysięg 0.5 m)
+  20  SM_Roof_Ridge_2m           2.0 × 0.3 × 0.25 m
+  21  SM_Roof_Verge_2m           0.3 × 2.24 (po spadku) × 0.3 m
+  22  SM_Chimney                 0.74 × 0.74 × 2.0 m (trzon 0.5 × 0.5)
+  23  SM_Wall_Gable_2m           2.0 × 0.3 × 1.0 m (trójkąt 1:2)
+  24  SM_Trim_StringCourse_2m    2.0 × 0.1 × 0.2 m
+  25  SM_Floor_Cotto_2x2         2.0 × 2.0 × 0.1 m
+
+SIATKA (snap w UE5):
+  - Główna siatka modułów: 0.5 m – UE snap 50 cm. Szerokości ścian 1 m / 2 m, głębokość domu 4 m, wysokość kondygnacji 3 m.
+  - Wysokość kondygnacji: 3.0 m – W rzeczywistości ok. 2.7–3.2 m (pomieszczenie + strop), zaokrąglone do 3 m.
+  - Grubość ściany: 0.3 m – W rzeczywistości 0.3–0.6 m (kamień/cegła), przyjęte 0.3 m, snap 10 cm.
+  - Otwór okna: 1.0 × 1.5 m – parapet na 1.0 m, nadproże na 2.5 m (snap 0.5 m).
+  - Otwór drzwi: 1.2 × 2.5 m – drzwi wejściowe i portafinestra mają ten sam otwór.
+  - Dach: spadek 1:2 (≈26.6°) – moduł 2 m szer. × 2 m rzutu × 1 m wzniesienia – wierzchołki zawsze na siatce 0.5 m.
+  - Okapy / gzymsy / listwy: 0.1 m – UE snap 10 cm (wysięgi 0.1, 0.5 m).
+  - Detale (ramy, okiennice, balaski): 0.05 m – UE snap 5 cm, tylko wewnątrz modułów.
+
+KONWENCJE:
+  - 1 jednostka Blendera = 1 m, Unit Scale 1.0, eksport FBX do UE (1 m = 100 uu).
+  - Pivot = lewy dolny róg PRZEDNIEJ (zewnętrznej) ściany modułu, w (0,0,0). Wyjątki: kolumna (środek podstawy), balkon (lico ściany, góra płyty = poziom podłogi), wstawki okien/drzwi (lewy dolny róg otworu).
+  - Front modułu patrzy w -Y, grubość ściany idzie w +Y.
+  - Nazwy: SM_<Kategoria>_<Wariant>_<rozmiar>. Materiały: M_Plaster, M_StoneTrim, M_StoneRubble, M_Brick, M_RoofTile, M_WoodPaint, M_WoodOld, M_Iron, M_Glass, M_Cotto (warianty kolorów jako Material Instances w UE).
