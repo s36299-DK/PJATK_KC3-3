@@ -12,9 +12,9 @@ Część 1 – Ściany (Davyd Kulikov, s36299)  (moduły: 7)
 
 Część 2 – Okna i drzwi (Łukasz Pochwatko, s35840)  (moduły: 5)
   08  SM_Window_Shuttered        2.3 × 0.3 × 1.75 m (otwór 1.0 × 1.5 m)
-  09  SM_Window_Arched           1.7 × 0.65 × 1.7 m (otwór łukowy 1.0 × 1.5 m)
+  09  SM_Window_Arched           1.7 × 0.6 × 1.7 m (otwór łukowy 1.0 × 1.5 m)
   10  SM_Door_Wooden             1.8 × 0.45 × 3.0 m (otwór 1.2 × 2.5 m)
-  11  SM_Door_Balcony            2.6 × 0.25 × 2.6 m (otwór 1.2 × 2.5 m)
+  11  SM_Door_Balcony            2.65 × 0.2 × 2.6 m (otwór 1.2 × 2.5 m)
   12  SM_Trim_Plinth_2m          2.0 × 0.12 × 0.6 m
 
 Część 3 – Balkony, schody, kolumny (Kacper Bogusz, s36428)  (moduły: 5)

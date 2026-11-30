@@ -21,7 +21,7 @@ KONWENCJE
   - 1 jednostka Blendera = 1 m, Unit Scale 1.0, eksport FBX do UE (1 m = 100 uu).
   - Pivot = lewy dolny róg PRZEDNIEJ (zewnętrznej) ściany modułu, w (0,0,0). Wyjątki: kolumna (środek podstawy), balkon (lico ściany, góra płyty = poziom podłogi), wstawki okien/drzwi (lewy dolny róg otworu).
   - Front modułu patrzy w -Y, grubość ściany idzie w +Y.
-  - Modelowanie destrukcyjne (jak przy klockach LEGO z PR1): każdy moduł to jeden obiekt z jedną siatką, wszystkie części połączone wspólną geometrią. Bevel zastosowany (0.008 m, 2 segmenty), siatka wyczyszczona, bez n-gonów (preferowane quady). Normalne na zewnątrz, Shade Smooth, krawędzie powyżej 50° jako Sharp, Weighted Normal (Face Area, 100, Keep Sharp) zastosowany. Łuki i okręgi mają liczbę segmentów podzielną przez 4.
+  - Blockout = prosta, poglądowa bryła: każdy moduł to jeden obiekt z jedną zamkniętą siatką, bez beveli i detali, bez nakładających się wierzchołków, krawędzi i ścian, bez zbędnej geometrii. Łuki z 12 segmentów. Detale (lamele, profile, fazowania) dopiero w modelu finalnym.
   - Do kontroli skali w pliku jest obiekt REF_Czlowiek_2m (kolekcja REF_Skala), nie eksportujemy go do UE.
   - Nazwy: SM_<Kategoria>_<Wariant>_<rozmiar>. Materiały: M_Plaster, M_StoneTrim, M_StoneRubble, M_Brick, M_RoofTile, M_WoodPaint, M_WoodOld, M_Iron, M_Glass, M_Cotto (warianty kolorów jako Material Instances w UE).
 
@@ -113,7 +113,7 @@ LISTA MODUŁÓW
 09 SM_Window_Arched
 
   Co to jest: Okno łukowe z ceglaną opaską, półokrągłym naświetlem i okiennicami. Wstawiane w SM_Wall_WindowArched_2m.
-  Wymiary: 1.7 × 0.65 × 1.7 m (otwór łukowy 1.0 × 1.5 m)
+  Wymiary: 1.7 × 0.6 × 1.7 m (otwór łukowy 1.0 × 1.5 m)
   Materiały: M_WoodPaint, M_Glass, M_Brick, M_StoneTrim
   Do wymodelowania: ceglana opaska łuku (pojedyncze cegły w klinach); półokrągłe naświetle z podziałem; okiennice dopasowane do łuku, uchylone; kamienny parapet
   Referencje: Windows/04_Arched_shutters_Lucca.jpg (okiennice łukowe, opaska); Balconies/01_Stone_balcony_arched_window.jpg (kamienny łuk okna); Exteriors/IMG_0993.webp (łukowe okna z okiennicami)
@@ -129,7 +129,7 @@ LISTA MODUŁÓW
 11 SM_Door_Balcony
 
   Co to jest: Portafinestra – przeszklone drzwi balkonowe z okiennicami żaluzjowymi, na piętra nad balkonami.
-  Wymiary: 2.6 × 0.25 × 2.6 m (otwór 1.2 × 2.5 m)
+  Wymiary: 2.65 × 0.2 × 2.6 m (otwór 1.2 × 2.5 m)
   Materiały: M_WoodPaint, M_Glass, M_StoneTrim
   Do wymodelowania: dwa skrzydła z cokołem i szprosami; okiennice wysokie (te same lamele co w SM_Window_Shuttered); kamienna opaska
   Referencje: Balconies/03_Blue_door_iron_balcony_Otranto.jpg (drzwi balkonowe); Exteriors/IMG_0989.jpeg (portafinestra na piętrze); Exteriors/Tuscan-villa-urns.jpg (okiennice drzwiowe)
